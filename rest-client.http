@@ -1,0 +1,41 @@
+### HOME ROUTE
+GET http://localhost:3000/
+### CREATE AN EVENT
+POST http://localhost:3000/events
+Content-Type: application/json
+
+{
+    "title": "show",
+    "description": "shdkasjd.asaaskd/a/da",
+    "date": "2025-12-30",
+    "location": "83",
+    "capacity": 50,
+    "registrations": [
+        {
+            "userId": "25"
+        }
+    ]
+}
+### GET ALL EVENTS
+GET http://localhost:3000/events?page=2
+### GET AN EVENT
+GET http://localhost:3000/events/40aa2a76-9aac-4571-a9a1-7484f8598c95
+### UPDATE AN EVENT
+PATCH http://localhost:3000/events/b285a55b-c570-4cfc-adaa-4d245316412d
+Content-Type: application/json
+
+{
+    "date": "2025-12-12"
+}
+### DELETE AN EVENT
+DELETE http://localhost:3000/events/ff3a6cec-d2eb-4a47-bd67-2287a9ca5e11
+### CREATE AN REGISTRAION FOR AN EVENT
+POST http://localhost:3000/events/7e896e50-f762-46d9-b6cc-baaa305400fb/register
+Content-Type: application/json
+
+{
+    "userId": "ai",
+    "event": "55caaa27-c791-4e6b-89b5-9d436350deaa"
+}
+### FETCH ALL REGISTERED EVENTS
+GET http://localhost:3000/events/55caaa27-c791-4e6b-89b5-9d436350deaa/registrations
